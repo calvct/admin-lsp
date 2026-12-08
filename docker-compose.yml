@@ -1,0 +1,20 @@
+services:
+  db:
+    image: mysql:8.4
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: lsp_poc
+      MYSQL_USER: lsp
+      MYSQL_PASSWORD: lsp
+      TZ: Asia/Jakarta
+    ports: ["3307:3306"]
+    volumes: [dbdata:/var/lib/mysql]
+  phpmyadmin:
+    image: phpmyadmin:5
+    environment:
+      PMA_HOST: db
+    ports: ["8080:80"]
+    depends_on: [db]
+volumes:
+  dbdata:
