@@ -39,6 +39,7 @@ export default function LetterForm({
   const [lspId, setLspId] = useState(edit?.lspId ?? lsps[0]?.id ?? 0)
   const skemaList = useMemo(() => lsps.find((l) => l.id === lspId)?.skemas ?? [], [lsps, lspId])
   const [skemaId, setSkemaId] = useState(ini?.skemaId ?? skemaList[0]?.id ?? 0)
+  const skemaNama = skemaList.find((x) => x.id === skemaId)?.name ?? ''
   const [tukName, setTukName] = useState(ini?.tukName ?? '')
   const [tukLetterNo, setTukLetterNo] = useState(ini?.tukLetterNo ?? '')
   const [tukLetterDate, setTukLetterDate] = useState(ini?.tukLetterDate ?? today)
@@ -78,7 +79,7 @@ export default function LetterForm({
 
   return (
     <form className="card formgrid" onSubmit={submit}>
-      <label>
+      <label className="span2">
         LSP
         <select value={lspId} onChange={(e) => onLspChange(Number(e.target.value))} disabled={!!edit}>
           {lsps.map((l) => (
@@ -86,13 +87,14 @@ export default function LetterForm({
           ))}
         </select>
       </label>
-      <label>
+      <label className="span2">
         Skema sertifikasi
-        <select value={skemaId} onChange={(e) => setSkemaId(Number(e.target.value))} required>
+        <select value={skemaId} onChange={(e) => setSkemaId(Number(e.target.value))} required title={skemaNama}>
           {skemaList.map((s) => (
             <option key={s.id} value={s.id}>{s.name}</option>
           ))}
         </select>
+        {skemaNama.length > 40 && <span className="fullname muted">{skemaNama}</span>}
       </label>
       <label className="span2">
         Nama TUK (ditulis lengkap, mis. PT. Nusantara Traisser)

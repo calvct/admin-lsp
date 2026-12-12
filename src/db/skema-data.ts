@@ -2,35 +2,35 @@
 // K3 memuat 'Teknisi K3 Listrik' dan LINGKUNGAN memuat 'Penanggung Jawab Pengendalian Pencemaran Udara (PPPU)'
 // karena nama itu dipakai pada surat konfirmasi yang sudah terbit.
 export const SKEMA_DATA: Record<string, string[]> = {
-  EDUTRAIN: [
+  "EDUTRAIN": [
     "Instruktur (Jenjang Kualifikasi IV)",
     "Instruktur Senior (Jenjang Kualifikasi V)",
     "Instruktur Master (Jenjang Kualifikasi VI)",
     "Penyelenggara Pelatihan (Jenjang Kualifikasi III)",
-    "Penyelia Pelatihan (Jenjang Kualifikasi IV)",
+    "Penyelia Pelatihan (Jenjang Kualifikasi IV)"
   ],
-  ENERGI: [
+  "ENERGI": [
     "Manajer Energi",
     "Auditor Energi",
-    "Pengukuran dan Verifikasi Kinerja Energi",
+    "Pengukuran dan Verifikasi Kinerja Energi"
   ],
-  PRODUKTIVITAS: [
+  "PRODUKTIVITAS": [
     "Promotor Produktivitas",
     "Auditor Sistem Manajemen Produktivitas",
     "Konsultan Produktivitas",
     "Ahli Produktivitas",
-    "Assessor Assessment Center",
+    "Assessor Assessment Center"
   ],
-  LINGKUNGAN: [
+  "LINGKUNGAN": [
     "Manajer Pengolahan Limbah B3 Jenjang Kualifikasi 6",
     "Penanggung Jawab Pengendalian Pencemaran Air",
     "Penanggung Jawab Pengendalian Pencemaran Udara",
     "Pemantauan Pengelolaan Limbah Bahan Berbahaya dan Beracun",
     "Penanggung Jawab Operasional Pengolahan Air Limbah",
     "Penanggung Jawab Operasional Instalasi Pengendalian Pencemaran Udara",
-    "Penanggung Jawab Pengendalian Pencemaran Udara (PPPU)",
+    "Penanggung Jawab Pengendalian Pencemaran Udara (PPPU)"
   ],
-  K3: [
+  "K3": [
     "Ahli Keselamatan dan Kesehatan Kerja Umum",
     "Pengawas Keselamatan dan Kesehatan Kerja Minyak dan Gas Bumi",
     "Authorized Gas Tester",
@@ -52,13 +52,13 @@ export const SKEMA_DATA: Record<string, string[]> = {
     "Ahli Utama Ruang Terbatas",
     "Teknisi Keselamatan dan Kesehatan Kerja Listrik",
     "Ahli Keselamatan dan Kesehatan Kerja Listrik",
-    "Teknisi K3 Listrik",
+    "Teknisi K3 Listrik"
   ],
-  PANGAN: [
+  "PANGAN": [
     "Penjamah Pangan",
     "Audit Internal Keamanan Pangan",
     "Audit Eksternal Keamanan Pangan",
     "Pengelolaan Cara Produksi Pangan Olahan Yang Baik (CPPOB)",
-    "Pengelolaan Higiene Sanitasi Makanan",
-  ],
-};
+    "Pengelolaan Higiene Sanitasi Makanan"
+  ]
+}
